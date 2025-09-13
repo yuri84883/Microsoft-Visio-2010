@@ -1,0 +1,131 @@
+ .u-section-1 {
+  background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('images/2298ea3823d43a8da27fb2ff77b357a98f9c4f9e13a3b06616e16a76dc3d4229d61236a41dbe7b14a7e73d58be1e601d133c76c6511a437f4af3a9_1280.jpg');
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.u-section-1 .u-sheet-1 {
+  min-height: 2801px;
+}
+
+.u-section-1 .u-image-1 {
+  width: 169px;
+  height: 207px;
+  margin: 0 auto 0 0;
+}
+
+.u-section-1 .u-image-2 {
+  width: 161px;
+  height: 207px;
+  margin: -207px 409px 0 auto;
+}
+
+.u-section-1 .u-text-1 {
+  font-size: 4.5rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin: 15px 76px 0 23px;
+}
+
+.u-section-1 .u-text-2 {
+  font-size: 1.5rem;
+  margin: 31px 369px 0 -11px;
+}
+
+.u-section-1 .u-image-3 {
+  width: 354px;
+  height: 237px;
+  margin: -1730px 0 0 auto;
+}
+
+.u-section-1 .u-image-4 {
+  width: 324px;
+  height: 223px;
+  margin: 498px 0 0 auto;
+}
+
+.u-section-1 .u-image-5 {
+  width: 318px;
+  height: 300px;
+  margin: 213px 0 0 auto;
+}
+
+.u-section-1 .u-btn-1 {
+  background-image: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-style: none;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin: 394px 299px 60px auto;
+  padding: 48px 75px 48px 74px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 2310px;
+  }
+
+  .u-section-1 .u-text-1 {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .u-section-1 .u-text-2 {
+    margin-right: 169px;
+  }
+
+  .u-section-1 .u-btn-1 {
+    --animation-custom_in-translate_x: 0px;
+    --animation-custom_in-translate_y: 0px;
+    --animation-custom_in-opacity: 0;
+    --animation-custom_in-rotate: 0deg;
+    --animation-custom_in-scale: 1;
+    margin-right: 99px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 1769px;
+  }
+
+  .u-section-1 .u-text-2 {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .u-section-1 .u-btn-1 {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 1327px;
+  }
+
+  .u-section-1 .u-image-2 {
+    margin-right: 379px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 827px;
+  }
+
+  .u-section-1 .u-image-2 {
+    margin-right: 179px;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-size: 3rem;
+  }
+
+  .u-section-1 .u-image-3 {
+    width: 340px;
+    height: 228px;
+  }
+}
